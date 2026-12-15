@@ -1,3 +1,20 @@
+# [1.12.0](https://github.com/de-it-krachten/ansible-role-slurm/compare/v1.11.0...v1.12.0) (2026-12-15)
+
+
+### Bug Fixes
+
+* Add firewall ports to be opened on client ([3362afc](https://github.com/de-it-krachten/ansible-role-slurm/commit/3362afca432c3410af14a8cbf805c0f68f0ea68e))
+* Standarize vars.yml ([96d25f1](https://github.com/de-it-krachten/ansible-role-slurm/commit/96d25f10472eb7225d116a1f606b74b3328f8828))
+* Update slurm/cgroup templates ([6410c1e](https://github.com/de-it-krachten/ansible-role-slurm/commit/6410c1e29e7ed7290e75cad3d408b6502ec45114))
+
+
+### Features
+
+* Add support for ansible-core 2.20+ ([d349c87](https://github.com/de-it-krachten/ansible-role-slurm/commit/d349c87e164c039aa5b5c68a7c78d545f70d56ed))
+* Allow to set other sacct levels than admin ([1a57802](https://github.com/de-it-krachten/ansible-role-slurm/commit/1a57802eb3f23847cf93ffd5b3376109dc73fb11))
+* client | Add support for sackd ([f9fda48](https://github.com/de-it-krachten/ansible-role-slurm/commit/f9fda48a04188d33bd95d355e8aafbe7537e0990))
+* Drop support for Debian 11 (Bullseye) ([645af02](https://github.com/de-it-krachten/ansible-role-slurm/commit/645af02b9a0fe9e2781152f3aa2a762d5f89b448))
+
 # [1.11.0](https://github.com/de-it-krachten/ansible-role-slurm/compare/v1.10.1...v1.11.0) (2026-04-03)
 
 

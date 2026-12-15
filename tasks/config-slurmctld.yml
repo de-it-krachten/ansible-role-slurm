@@ -123,7 +123,7 @@
     cmd: >-
       /usr/bin/sacctmgr -i add user {{ item.name }}
       defaultaccount={{ slurm_account_name }}
-      adminlevel=admin
+      adminlevel={{ item.adminlevel }}
   changed_when: true
   when: item.state == 'present' and _slurm_users.stdout is not search(item.name)
   notify: Restart slurmctld
@@ -134,7 +134,7 @@
     cmd: >-
       /usr/bin/sacctmgr -i remove user {{ item.name }}
       defaultaccount={{ slurm_account_name }}
-      adminlevel=admin
+      adminlevel={{ item.adminlevel }}
   changed_when: true
   when: item.state == 'absent' and _slurm_users.stdout is search(item.name)
   notify: Restart slurmctld

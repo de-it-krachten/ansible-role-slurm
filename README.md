@@ -410,6 +410,11 @@ slurm_firewall_ports:
   vars:
     munge_key: tests/munge.key
     munge_socket_mode: '0666'
+    slurm_users:
+      - name: john
+        adminlevel: admin
+      - name: jane
+        adminlevel: none
   roles:
     - deitkrachten.munge
   tasks:

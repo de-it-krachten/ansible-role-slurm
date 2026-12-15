@@ -68,6 +68,11 @@ molecule:
     all:
       slurm_uses_dns: false
       slurm_node_active: true
+      slurms_users:
+        - name: john
+          adminlevel: admin
+        - name: jane
+          adminlevel: none
   host_vars:
     slurm-{{ platform.name }}-db:
       slurm_db_host: "slurm-{{ platform.name }}-db"
